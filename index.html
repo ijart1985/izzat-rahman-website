@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Izzat Rahman — DIY PC + Doa 🇲🇾</title>
+<meta name="description" content="PC Lama Jangan Buang. Belajar jaga, laju dan baiki PC sendiri langkah demi langkah, diselit doa dan kehidupan sawah moden Kedah. Video baru tiap hari di TikTok @mr.izzat.rahman.">
+<style>
+  :root{
+    --bg:#040a18; --bg2:#071224; --card:#0a1830; --line:#12325e;
+    --neon:#00aaff; --neon2:#4dd2ff; --text:#eaf4ff; --muted:#9db8d6;
+    --gold:#ffc94d; --green:#2fe08a;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{background:var(--bg);color:var(--text);font-family:'Segoe UI',system-ui,-apple-system,Roboto,Arial,sans-serif;line-height:1.6}
+  a{color:inherit;text-decoration:none}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+
+  header{position:sticky;top:0;z-index:10;background:rgba(4,10,24,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+  .nav{display:flex;align-items:center;justify-content:space-between;padding:14px 0}
+  .logo{font-weight:800;font-size:1.15rem;letter-spacing:.5px}
+  .logo span{color:var(--neon)}
+  .nav nav{display:flex;gap:22px;font-size:.95rem;color:var(--muted)}
+  .nav nav a:hover{color:var(--neon2)}
+  @media(max-width:640px){.nav nav{display:none}}
+
+  .hero{padding:84px 0 64px;text-align:center;background:
+    radial-gradient(700px 340px at 50% -60px,rgba(0,170,255,.28),transparent 70%),
+    linear-gradient(180deg,var(--bg2),var(--bg))}
+  .avatar{width:104px;height:104px;margin:0 auto 22px;border-radius:50%;
+    display:flex;align-items:center;justify-content:center;font-size:2.1rem;font-weight:800;
+    background:linear-gradient(145deg,#0a2a52,#04101f);border:3px solid var(--neon);
+    box-shadow:0 0 34px rgba(0,170,255,.45);color:var(--neon2)}
+  .hero h1{font-size:clamp(2.2rem,6vw,3.6rem);line-height:1.12;font-weight:800}
+  .hero h1 .neon{color:var(--neon);text-shadow:0 0 22px rgba(0,170,255,.55)}
+  .hero p.lead{max-width:640px;margin:18px auto 8px;color:var(--muted);font-size:1.12rem}
+  .tag{display:inline-block;margin-top:14px;padding:6px 16px;border:1px solid var(--line);
+    border-radius:999px;color:var(--neon2);font-size:.9rem;background:rgba(0,170,255,.07)}
+  .cta{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-top:32px}
+  .btn{display:inline-block;padding:14px 30px;border-radius:12px;font-weight:700;font-size:1rem;transition:.2s}
+  .btn-main{background:var(--neon);color:#02101f;box-shadow:0 6px 24px rgba(0,170,255,.4)}
+  .btn-main:hover{background:var(--neon2);transform:translateY(-2px)}
+  .btn-ghost{border:1px solid var(--line);color:var(--text);background:rgba(255,255,255,.03)}
+  .btn-ghost:hover{border-color:var(--neon);color:var(--neon2)}
+
+  section{padding:64px 0}
+  h2{font-size:clamp(1.6rem,4vw,2.2rem);font-weight:800;margin-bottom:8px}
+  h2 .neon{color:var(--neon)}
+  .sub{color:var(--muted);max-width:680px;margin-bottom:34px}
+
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+  .card{background:linear-gradient(165deg,var(--card),#061222);border:1px solid var(--line);
+    border-radius:16px;padding:24px;transition:.2s;display:block}
+  a.card:hover{border-color:var(--neon);transform:translateY(-3px);box-shadow:0 12px 30px rgba(0,170,255,.16)}
+  .card .icon{font-size:1.9rem;margin-bottom:12px}
+  .card h3{font-size:1.12rem;margin-bottom:6px}
+  .card p{color:var(--muted);font-size:.95rem}
+  .card .go{display:inline-block;margin-top:14px;color:var(--neon2);font-weight:700;font-size:.9rem}
+  .badge{display:inline-block;font-size:.72rem;font-weight:800;letter-spacing:.6px;padding:3px 10px;
+    border-radius:999px;margin-bottom:12px;text-transform:uppercase}
+  .b-pc{background:rgba(0,170,255,.14);color:var(--neon2)}
+  .b-doa{background:rgba(255,201,77,.14);color:var(--gold)}
+  .b-sawah{background:rgba(47,224,138,.14);color:var(--green)}
+
+  .series{background:linear-gradient(180deg,var(--bg2),var(--bg));border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px;counter-reset:step}
+  .step{background:rgba(255,255,255,.03);border:1px solid var(--line);border-radius:16px;padding:24px}
+  .step::before{counter-increment:step;content:"PART " counter(step);display:inline-block;
+    font-size:.75rem;font-weight:800;letter-spacing:1px;color:#02101f;background:var(--neon);
+    padding:4px 12px;border-radius:999px;margin-bottom:14px}
+  .step h3{margin-bottom:6px}
+  .step p{color:var(--muted);font-size:.95rem}
+  .step a{display:inline-block;margin-top:14px;color:var(--neon2);font-weight:700;font-size:.92rem}
+  .step.soon{opacity:.75}
+  .step.soon::before{background:var(--gold)}
+
+  .team{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px}
+  .agent{background:rgba(255,255,255,.03);border:1px solid var(--line);border-radius:14px;padding:18px}
+  .agent h3{font-size:1rem;color:var(--neon2);margin-bottom:4px}
+  .agent p{color:var(--muted);font-size:.9rem}
+
+  .quote{text-align:center;padding:72px 0;background:radial-gradient(600px 280px at 50% 110%,rgba(0,170,255,.22),transparent 70%)}
+  .quote p{font-size:clamp(1.3rem,3.4vw,1.9rem);font-weight:700;max-width:760px;margin:0 auto 10px}
+  .quote small{color:var(--muted)}
+
+  footer{border-top:1px solid var(--line);padding:36px 0;text-align:center;color:var(--muted);font-size:.92rem}
+  footer a{color:var(--neon2);font-weight:700}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <div class="logo">IZZAT<span>RAHMAN</span></div>
+    <nav>
+      <a href="#video">Video Pilihan</a>
+      <a href="#siri">Siri PC Lama</a>
+      <a href="#team">Team Ejen AI</a>
+      <a href="https://www.tiktok.com/@mr.izzat.rahman" target="_blank" rel="noopener">TikTok</a>
+    </nav>
+  </div>
+</header>
+
+<div class="hero">
+  <div class="wrap">
+    <div class="avatar">IR</div>
+    <h1>PC Lama <span class="neon">Jangan Buang</span></h1>
+    <p class="lead">Belajar laju, jaga dan baiki PC hang sendiri — langkah demi langkah, loghat Kedah, senang faham. Diselit doa dan sawah moden tanah air kita.</p>
+    <span class="tag">DIY PC + doa 🇲🇾 &nbsp;|&nbsp; Video baru tiap hari</span>
+    <div class="cta">
+      <a class="btn btn-main" href="https://www.tiktok.com/@mr.izzat.rahman" target="_blank" rel="noopener">Follow di TikTok</a>
+      <a class="btn btn-ghost" href="#siri">Mula Siri PC Lama</a>
+    </div>
+  </div>
+</div>
+
+<section id="video">
+  <div class="wrap">
+    <h2>Video <span class="neon">Pilihan</span></h2>
+    <p class="sub">Yang paling ramai tengok dan paling berguna. Tekan mana-mana kad, terus pi TikTok.</p>
+    <div class="grid">
+      <a class="card" href="https://www.tiktok.com/@mr.izzat.rahman/video/7723732254547135750" target="_blank" rel="noopener">
+        <span class="badge b-doa">Doa</span>
+        <div class="icon">🤲</div>
+        <h3>Doa Qunut — Bacaan Penuh</h3>
+        <p>Bacaan doa qunut Subuh, perlahan dan jelas. Video paling kuat channel ni setakat ni.</p>
+        <span class="go">Tengok video →</span>
+      </a>
+      <a class="card" href="https://www.tiktok.com/@mr.izzat.rahman/video/7724314039622372628" target="_blank" rel="noopener">
+        <span class="badge b-doa">Doa</span>
+        <div class="icon">🕌</div>
+        <h3>Ayat Kursi + Manfaat Dia</h3>
+        <p>Bacaan penuh Ayat Kursi, lepas tu manfaat dan khasiat dia — lepas solat, sebelum tidur, pagi dan petang.</p>
+        <span class="go">Tengok video →</span>
+      </a>
+      <a class="card" href="https://www.tiktok.com/@mr.izzat.rahman/video/7723491683454684468" target="_blank" rel="noopener">
+        <span class="badge b-pc">DIY PC</span>
+        <div class="icon">⚡</div>
+        <h3>XMP dalam BIOS — RAM Laju Penuh</h3>
+        <p>RAM hang mungkin jalan separuh speed ja. Hidupkan XMP, bagi dia jalan ikut spec sebenar.</p>
+        <span class="go">Tengok video →</span>
+      </a>
+      <a class="card" href="https://www.tiktok.com/@mr.izzat.rahman/video/7723715340609277236" target="_blank" rel="noopener">
+        <span class="badge b-pc">DIY PC</span>
+        <div class="icon">💾</div>
+        <h3>SSD vs HDD — Mana Patut Tukar Dulu</h3>
+        <p>Upgrade paling berbaloi untuk PC lama. Bezanya malam dengan siang.</p>
+        <span class="go">Tengok video →</span>
+      </a>
+      <a class="card" href="https://www.tiktok.com/@mr.izzat.rahman/video/7723904370974166293" target="_blank" rel="noopener">
+        <span class="badge b-pc">DIY PC</span>
+        <div class="icon">🚀</div>
+        <h3>PC Lambat Masa Baru On?</h3>
+        <p>Tutup startup apps yang tak perlu — cara selamat, boleh undo bila-bila masa.</p>
+        <span class="go">Tengok video →</span>
+      </a>
+      <a class="card" href="https://www.tiktok.com/@mr.izzat.rahman/video/7723935941429054740" target="_blank" rel="noopener">
+        <span class="badge b-sawah">Sawah Moden</span>
+        <div class="icon">🚁</div>
+        <h3>Drone Tabur Baja &amp; Racun</h3>
+        <p>Pertanian sawah cara moden — drone besar tabur baja dan sembur racun atas bendang Kedah.</p>
+        <span class="go">Tengok video →</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section class="series" id="siri">
+  <div class="wrap">
+    <h2>Siri <span class="neon">PC Lama Jangan Buang</span></h2>
+    <p class="sub">Siri bersambung untuk owner PC lama: check satu-satu, baiki yang perlu, jangan buang dulu. Ikut turutan part dia.</p>
+    <div class="steps">
+      <div class="step">
+        <h3>Check Health SSD / HDD</h3>
+        <p>SSD hang boleh mati tiba-tiba. Check health dia dengan CrystalDiskInfo — Good, Caution atau Bad — sebelum data hilang.</p>
+        <a href="https://www.tiktok.com/@mr.izzat.rahman/video/7723915000892362004" target="_blank" rel="noopener">Tengok Part 1 →</a>
+      </div>
+      <div class="step">
+        <h3>RAM Hang 8GB ka 16GB?</h3>
+        <p>Check RAM kat Task Manager: berapa GB, speed berapa, slot penuh ka dak. Baru tau patut tambah ka dak.</p>
+        <a href="https://www.tiktok.com/@mr.izzat.rahman/video/7724303334286445832" target="_blank" rel="noopener">Tengok Part 2 →</a>
+      </div>
+      <div class="step soon">
+        <h3>Part Seterusnya</h3>
+        <p>Siri ni jalan terus — suhu CPU, boot order, PSU, thermal paste dan backup. Follow supaya tak terlepas part baru.</p>
+        <a href="https://www.tiktok.com/@mr.izzat.rahman" target="_blank" rel="noopener">Follow untuk part baru →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="team">
+  <div class="wrap">
+    <h2>Dibantu <span class="neon">Team Ejen AI</span></h2>
+    <p class="sub">Channel ni dibina dengan team ejen AI yang kami bangunkan sendiri sikit-sikit — dari kosong, kos percuma. Setiap ejen ada kerja dia.</p>
+    <div class="team">
+      <div class="agent"><h3>Ejen Idea</h3><p>Fikir topik dan hook, bagi skor potensi.</p></div>
+      <div class="agent"><h3>Ejen Trend</h3><p>Tapis trend — mana buat, mana skip.</p></div>
+      <div class="agent"><h3>Ejen TikTok</h3><p>Tulis skrip, subtitle dan caption.</p></div>
+      <div class="agent"><h3>Ejen Design</h3><p>Reka thumbnail dan struktur grafik video.</p></div>
+      <div class="agent"><h3>Ejen Promosi</h3><p>Pelan promosi organik, balas komen.</p></div>
+      <div class="agent"><h3>Ejen Analytics</h3><p>Baca data, pilih topik seterusnya.</p></div>
+    </div>
+  </div>
+</section>
+
+<div class="quote">
+  <div class="wrap">
+    <p>“PC lama jangan buang. Ejen pun sama — upgrade sikit-sikit sampai jadi team.”</p>
+    <small>— Izzat Rahman, Alor Janggus, Kedah</small>
+    <div class="cta">
+      <a class="btn btn-main" href="https://www.tiktok.com/@mr.izzat.rahman" target="_blank" rel="noopener">Jumpa di TikTok @mr.izzat.rahman</a>
+    </div>
+  </div>
+</div>
+
+<footer>
+  <div class="wrap">
+    <p>© 2026 Izzat Rahman · DIY PC + doa 🇲🇾 · <a href="https://www.tiktok.com/@mr.izzat.rahman" target="_blank" rel="noopener">TikTok @mr.izzat.rahman</a></p>
+    <p style="margin-top:6px">Video dihasilkan dengan bantuan AI dan dilabel AI-generated di TikTok.</p>
+  </div>
+</footer>
+
+</body>
+</html>
